@@ -1,0 +1,7 @@
+Dataset Name: Supermarket Sales
+
+Source: Kaggle
+
+Dataset Link: https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales
+
+Description: This dataset contains 1,000 supermarket transaction records with details such as branch, city, product line, quantity, sales, payment method, date, and customer rating.
