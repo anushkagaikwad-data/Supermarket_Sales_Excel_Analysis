@@ -62,4 +62,4 @@ Successfully prepared and analyzed the supermarket sales dataset using Excel. Th
 
 ## Author
 
-Data Analytics Project – Week 2
+Anushka Gaikwad
